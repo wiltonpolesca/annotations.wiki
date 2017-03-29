@@ -11,6 +11,7 @@ Pacotes locais comumente usado nos projetos
 * Icons: `mdi`
 * Framework de componente: `bootstrap@4.0.0-alpha.6 @angular/material hammerjs`
 
+`[sudo] npm install --save ng2-translate flexboxgrid lodash mdi bootstrap@4.0.0-alpha.6 @angular/material hammerjs`
 
 Em avaliação
 * ng2-pagination
